@@ -1,0 +1,23 @@
+# 模型文件（通常很大）
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+
+# 数据集和缓存
+__pycache__/
+*.pyc
+*.log
+data/
+cache/
+runs/
+
+# 输出目录
+outputs/
+checkpoints/
+
+# 其他
+.DS_Store
+*.swp
+*.tmp
